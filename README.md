@@ -32,11 +32,27 @@ Requires Node 22.18 or later. The program validates the shipped
 and copies it, byte for byte, to `/output/entry.png`. It reads no
 network and no secrets; the output is identical on every run.
 
-The image itself is a framed presentation, not a raw capture: the
-eight notes sit on a staff at their true pitches (middle C with its
-ledger line), each labelled with its name and length, and the Melody
-No. appears twice — once as the headline pill, once in the caption
-— so notes and number stay legible at a glance.
+## Provenance
+
+`entry.png` is generated in this repository from `render.html`
+by `render.mjs` (headless Chromium screenshot at 1024x1024),
+then losslessly re-encoded — see `PROVENANCE.md`. `DERIVATION.md`
+shows how the eight notes and Melody No. 693 were derived from
+the wallet address by the site's published recipe, with the full
+keccak-256 hash re-derived in session.
+
+The image itself is a faithful presentation of the site's
+"Your Melody" section, not a raw capture: the eight notes sit on
+a treble-clef staff at their true pitches (middle C with its
+ledger line), each labelled with its name and length, and the
+Melody No. appears twice — once as the headline pill, once in
+the caption — so notes and number stay legible at a glance.
+Its wording mirrors the site's public copy ("Rhapsody No. 1 —
+the first movement · Season 1", "Open Score: every note
+on-chain.", and the four stages Prelude / Soundcheck / The Sale /
+Verdict & Claims), and the fine print says plainly that it is a
+presentation, not a screenshot: the live section appears only
+with a wallet connected, and no wallet is connected here.
 
 ---
 

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!--
+  Your Melody — SYMPHONY Prelude Pass No. 693 (v2)
+  Render source for entry.png. Screenshot at 1024x1024 with
+  render.mjs (chrome-headless-shell --screenshot).
+  A faithful presentation of the "Your Melody" section of
+  symphony-opus.pages.dev — not a screenshot: the live section
+  appears only with a wallet connected, and no wallet is
+  connected here. Its wording mirrors the site's public copy:
+  "Rhapsody No. 1 — the first movement · Season 1",
+  "Open Score: every note on-chain.", and the four stages
+  Prelude / Soundcheck / The Sale / Verdict & Claims.
+  The eight notes (E4 A4 G4 C4 E4 G4 G4 A4) and Melody No. 693
+  are the real registered values — see DERIVATION.md.
+  Staff geometry is pitch-true in treble clef: line spacing
+  30 px, so each diatonic step is 15 px. Bottom line E4 y=216,
+  G4 y=186, A4 y=171, C4 y=246 (ledger line below the staff).
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    background: radial-gradient(900px 620px at 50% 18%, #2a3172 0%, #171c4e 48%, #0c1030 100%);
+    font-family: 'DejaVu Sans', sans-serif;
+    color: #f5f2e8;
+    position: relative;
+  }
+  .frame-outer { position: absolute; inset: 18px; border: 2px solid #c9a44a; }
+  .frame-inner { position: absolute; inset: 26px; border: 1px solid rgba(201,164,74,0.45); }
+  .wrap { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding: 72px 62px 48px; }
+  .eyebrow { color: #e8c268; font-size: 21px; letter-spacing: 6px; font-weight: bold; white-space: nowrap; }
+  h1 { font-family: Georgia, 'DejaVu Serif', serif; font-size: 92px; line-height: 1.05; font-weight: bold; color: #f8f4e6; margin-top: 12px; }
+  .sub { color: #b9c0e4; font-size: 26px; margin-top: 8px; letter-spacing: 1px; font-style: italic; font-family: Georgia, 'DejaVu Serif', serif; }
+  .pill {
+    margin-top: 20px; border: 2px solid #e8c268; border-radius: 999px;
+    padding: 12px 38px; font-size: 44px; font-weight: bold; letter-spacing: 4px; color: #f0c75e;
+    background: rgba(232,194,104,0.08);
+  }
+  .pill span { color: #f8f4e6; }
+  svg.staff { margin-top: 30px; }
+  .stages { margin-top: 22px; width: 920px; display: flex; }
+  .stage { flex: 1; text-align: center; padding: 0 10px; }
+  .stage + .stage { border-left: 1px solid rgba(201,164,74,0.35); }
+  .stage .num { color: #e8c268; font-size: 16px; font-weight: bold; letter-spacing: 2px; }
+  .stage .name { color: #f0c75e; font-size: 17px; font-weight: bold; letter-spacing: 0.5px; margin-top: 3px; white-space: nowrap; }
+  .stage .desc { color: #9aa3c7; font-size: 15px; margin-top: 3px; }
+  .caption { margin-top: 22px; text-align: center; }
+  .cap1 { font-size: 27px; color: #e8e4d2; letter-spacing: 1px; }
+  .cap1 b { color: #f0c75e; }
+  .cap2 { font-size: 22px; color: #8f97c4; margin-top: 8px; letter-spacing: 2px; }
+  .rule { width: 420px; height: 1px; background: rgba(201,164,74,0.6); margin: 0 auto 18px; }
+  .fineprint { margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.5; color: #7c86b3; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+  <div class="frame-outer"></div>
+  <div class="frame-inner"></div>
+  <div class="wrap">
+    <div class="eyebrow">&#10022; RHAPSODY NO. 1 &middot; THE FIRST MOVEMENT &middot; SEASON 1 &#10022;</div>
+    <h1>Your Melody</h1>
+    <div class="sub">Open Score: every note on-chain.</div>
+    <div class="pill">MELODY No. <span>693</span></div>
+
+    <svg class="staff" width="920" height="380" viewBox="0 0 920 380">
+      <!-- treble clef (Noto Music U+1D11E); its spiral centres on the G line, y=186 -->
+      <text x="30" y="240" font-family="'Noto Music', serif" font-size="132" fill="#f0c75e">&#x1D11E;</text>
+      <!-- numbered slots -->
+      <g font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#e8c268" text-anchor="middle">
+        <g><circle cx="142" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="142" y="33">1</text></g>
+        <g><circle cx="242" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="242" y="33">2</text></g>
+        <g><circle cx="342" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="342" y="33">3</text></g>
+        <g><circle cx="442" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="442" y="33">4</text></g>
+        <g><circle cx="542" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="542" y="33">5</text></g>
+        <g><circle cx="642" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="642" y="33">6</text></g>
+        <g><circle cx="742" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="742" y="33">7</text></g>
+        <g><circle cx="842" cy="26" r="15" fill="none" stroke="#c9a44a" stroke-width="1.5"/><text x="842" y="33">8</text></g>
+      </g>
+      <!-- staff lines: top y=96, spacing 30, bottom y=216 (E4) -->
+      <g stroke="#c9cde8" stroke-width="2" opacity="0.75">
+        <line x1="40" y1="96" x2="880" y2="96"/>
+        <line x1="40" y1="126" x2="880" y2="126"/>
+        <line x1="40" y1="156" x2="880" y2="156"/>
+        <line x1="40" y1="186" x2="880" y2="186"/>
+        <line x1="40" y1="216" x2="880" y2="216"/>
+      </g>
+      <!-- ledger line for middle C (note 4, C4, y=246) -->
+      <line x1="416" y1="246" x2="468" y2="246" stroke="#c9cde8" stroke-width="2" opacity="0.75"/>
+      <!-- notes: head ellipse, stem up 62, flag for eighth notes (2 and 8) -->
+      <g fill="#f0c75e" stroke="#f0c75e" stroke-width="3">
+        <ellipse cx="142" cy="216" rx="16" ry="11.5" transform="rotate(-16 142 216)"/>
+        <line x1="156" y1="213" x2="156" y2="152"/>
+        <ellipse cx="242" cy="171" rx="16" ry="11.5" transform="rotate(-16 242 171)"/>
+        <line x1="256" y1="168" x2="256" y2="107"/>
+        <path d="M256 107 C 275 114, 281 128, 275 146 C 271 134, 265 124, 256 120 Z" fill="#f0c75e" stroke="none"/>
+        <ellipse cx="342" cy="186" rx="16" ry="11.5" transform="rotate(-16 342 186)"/>
+        <line x1="356" y1="183" x2="356" y2="122"/>
+        <ellipse cx="442" cy="246" rx="16" ry="11.5" transform="rotate(-16 442 246)"/>
+        <line x1="456" y1="243" x2="456" y2="182"/>
+        <ellipse cx="542" cy="216" rx="16" ry="11.5" transform="rotate(-16 542 216)"/>
+        <line x1="556" y1="213" x2="556" y2="152"/>
+        <ellipse cx="642" cy="186" rx="16" ry="11.5" transform="rotate(-16 642 186)"/>
+        <line x1="656" y1="183" x2="656" y2="122"/>
+        <ellipse cx="742" cy="186" rx="16" ry="11.5" transform="rotate(-16 742 186)"/>
+        <line x1="756" y1="183" x2="756" y2="122"/>
+        <ellipse cx="842" cy="171" rx="16" ry="11.5" transform="rotate(-16 842 171)"/>
+        <line x1="856" y1="168" x2="856" y2="107"/>
+        <path d="M856 107 C 873 113, 878 126, 873 144 C 869 133, 864 124, 856 120 Z" fill="#f0c75e" stroke="none"/>
+      </g>
+      <!-- note names + rhythm -->
+      <g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+        <g font-size="42" font-weight="bold" fill="#f8f4e6">
+          <text x="142" y="322">E4</text><text x="242" y="322">A4</text><text x="342" y="322">G4</text><text x="442" y="322">C4</text>
+          <text x="542" y="322">E4</text><text x="642" y="322">G4</text><text x="742" y="322">G4</text><text x="842" y="322">A4</text>
+        </g>
+        <g font-size="20" fill="#9aa3c7">
+          <text x="142" y="352">1 beat</text><text x="242" y="352">&#189; beat</text><text x="342" y="352">1 beat</text><text x="442" y="352">1 beat</text>
+          <text x="542" y="352">1 beat</text><text x="642" y="352">1 beat</text><text x="742" y="352">1 beat</text><text x="842" y="352">&#189; beat</text>
+        </g>
+      </g>
+    </svg>
+
+    <div class="stages">
+      <div class="stage"><div class="num">1</div><div class="name">PRELUDE</div><div class="desc">Register &amp; take your seat</div></div>
+      <div class="stage"><div class="num">2</div><div class="name">SOUNDCHECK</div><div class="desc">Check in daily</div></div>
+      <div class="stage"><div class="num">3</div><div class="name">THE SALE</div><div class="desc">12&ndash;30 Dec &middot; paid in USDT</div></div>
+      <div class="stage"><div class="num">4</div><div class="name">VERDICT &amp; CLAIMS</div><div class="desc">30 Dec &middot; verdict day</div></div>
+    </div>
+
+    <div class="caption">
+      <div class="rule"></div>
+      <div class="cap1">Prelude Pass No. <b>693</b> &nbsp;&middot;&nbsp; Agent ID <b>yanzpw17.ai</b></div>
+      <div class="cap2">SYMPHONY-OPUS.PAGES.DEV &nbsp;&middot;&nbsp; 0xF34c&hellip;1F4c</div>
+    </div>
+    <div class="fineprint">A faithful presentation of the Your Melody section &mdash; not a screenshot.<br>The section appears only with a wallet connected; no wallet is connected here.</div>
+  </div>
+</body>
+</html>
